@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    // 将 target 改为 ES2015 或更高
+    "target": "ES2015",
+    // 或者用 ES2016, ES2017, ES2020, ESNext 等
+    
+    // 确保 lib 包含 ES2015
+    "lib": ["ES2015", "DOM"],  // 至少要有 ES2015
+    
+    // 其他配置保持不变...
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    },
+    "types": ["node"]
+  }
+}

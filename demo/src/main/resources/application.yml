@@ -1,0 +1,11 @@
+server:
+  port: 8088
+  servlet:
+    context-path: /
+
+spring:
+  profiles:
+    active: dev
+
+mybatis-plus:
+  type-enums-package: com.example.demo.base.constant

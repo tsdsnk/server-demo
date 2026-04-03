@@ -1,0 +1,26 @@
+{
+  "name": "demo-vue",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vue/compiler-sfc": "^3.5.26",
+    "async-validator": "^4.2.5",
+    "axios": "^1.13.1",
+    "element-plus": "^2.11.3",
+    "js-cookie": "^3.0.5",
+    "v-clipboard": "^3.0.0-next.1",
+    "vue": "^3.4.31",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.5",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "vite": "^5.3.4"
+  }
+}

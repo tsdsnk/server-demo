@@ -1,0 +1,36 @@
+application:
+  name: "demo"
+  frontend: "http://120.25.195.148:60001"
+  security:
+    jwt:
+      token: "jkan46DsBJasKL78dfFAbovasd"
+      ttl: 36000000
+      remember-me: 604800000
+      ignore-path:
+        [ "/login" ]
+    aes:
+      # secret-key需要为 16/24/32 位
+      secret-key: "aU7tB9cJ6bG9tZ0uG4sI4hJ5yI5zS9dA"
+
+  strategy:
+    max-application: 4
+
+
+spring:
+  thymeleaf:
+    cache: false  # true for product
+    mode: HTML
+    encoding: UTF-8
+    servlet:
+      content-type: text/html
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: demo
+    password: 123456
+    url: jdbc:mysql://localhost:3306/db_server?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+    initialization-mode: never
+    sql-script-encoding: UTF-8
+    schema:
+      - classpath:schema.sql
+    data:
+      - classpath:data.sql
